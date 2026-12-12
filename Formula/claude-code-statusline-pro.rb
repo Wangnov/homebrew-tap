@@ -1,25 +1,25 @@
 class ClaudeCodeStatuslinePro < Formula
   desc "Enhanced statusline for Claude Code with 10x performance"
   homepage "https://github.com/Wangnov/claude-code-statusline-pro"
-  version "4.1.1"
+  version "4.1.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/Wangnov/claude-code-statusline-pro/releases/download/v4.1.1/claude-code-statusline-pro-aarch64-apple-darwin.tar.xz"
-      sha256 "a6ca6ce80bb84bed727275682ce981f00767f3a57c9ac2b78fec1ccac359d60e"
+      url "https://github.com/Wangnov/claude-code-statusline-pro/releases/download/v4.1.2/claude-code-statusline-pro-aarch64-apple-darwin.tar.xz"
+      sha256 "4b4da47ffbaf841b99fd8b13bacd30f92b70017c8ce000ab1019569af7154074"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Wangnov/claude-code-statusline-pro/releases/download/v4.1.1/claude-code-statusline-pro-x86_64-apple-darwin.tar.xz"
-      sha256 "256418f236b8672a882ef8860721539bb6883c3f83793354367c364a6a1bb821"
+      url "https://github.com/Wangnov/claude-code-statusline-pro/releases/download/v4.1.2/claude-code-statusline-pro-x86_64-apple-darwin.tar.xz"
+      sha256 "e5654ab1d698a3f310717cd35752d921648ebf80db24b8a4a10a2c35fd359867"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Wangnov/claude-code-statusline-pro/releases/download/v4.1.1/claude-code-statusline-pro-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "33f1279d8d7076b84aaff51a5dbe97ffa79b88a6478ca6cc8caa08041fae282d"
+      url "https://github.com/Wangnov/claude-code-statusline-pro/releases/download/v4.1.2/claude-code-statusline-pro-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "8b6559db49d5fdd71b1b44433399833c54ca2c6d945ee511da106074a655804d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Wangnov/claude-code-statusline-pro/releases/download/v4.1.1/claude-code-statusline-pro-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "380d60464dbd7c1056cf4b77a5b2704bb240aa525bb1a768166816f6c4f1db79"
+      url "https://github.com/Wangnov/claude-code-statusline-pro/releases/download/v4.1.2/claude-code-statusline-pro-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "b238bfde6993c3f6b974832b3e7028771e2032eddbb39f0b269f99af84a0096d"
     end
   end
   license "MIT"
@@ -53,10 +53,18 @@ class ClaudeCodeStatuslinePro < Formula
   end
 
   def install
-    bin.install "claude-code-statusline-pro" if OS.mac? && Hardware::CPU.arm?
-    bin.install "claude-code-statusline-pro" if OS.mac? && Hardware::CPU.intel?
-    bin.install "claude-code-statusline-pro" if OS.linux? && Hardware::CPU.arm?
-    bin.install "claude-code-statusline-pro" if OS.linux? && Hardware::CPU.intel?
+    if OS.mac? && Hardware::CPU.arm?
+      bin.install "claude-code-statusline-pro"
+    end
+    if OS.mac? && Hardware::CPU.intel?
+      bin.install "claude-code-statusline-pro"
+    end
+    if OS.linux? && Hardware::CPU.arm?
+      bin.install "claude-code-statusline-pro"
+    end
+    if OS.linux? && Hardware::CPU.intel?
+      bin.install "claude-code-statusline-pro"
+    end
 
     install_binary_aliases!
 
