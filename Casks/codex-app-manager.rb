@@ -1,9 +1,9 @@
 cask "codex-app-manager" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.5.21"
-  sha256 arm:   "7431d30f446718079dbb9b488e087d44745bb334dad05874d9225bd7c63137d5",
-         intel: "090e5f8e59ec5de6d12308b48a3c77c7e897b375189a8007e4dc70e0c14fbeb2"
+  version "0.5.22"
+  sha256 arm:   "aea86446a2e5d4c565d7c6c91688b1dba18bc8cc2e28ab9758660220b1696385",
+         intel: "06a23ed75c5e9fbe131e92b22fa663c4ec913e3ed1df609f72cf26dc6b5f9a4e"
 
   url "https://github.com/Wangnov/Codex-App-Manager/releases/download/v#{version}/CodexAppManager_#{arch}.dmg"
   name "Codex App Manager"
