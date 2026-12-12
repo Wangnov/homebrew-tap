@@ -1,25 +1,25 @@
 class GptImage2Skill < Formula
   desc "Agent-first GPT Image 2 CLI and installable skill runtime."
   homepage "https://github.com/Wangnov/gpt-image-2-skill"
-  version "0.8.0"
+  version "0.8.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/Wangnov/gpt-image-2-skill/releases/download/v0.8.0/gpt-image-2-skill-aarch64-apple-darwin.tar.xz"
-      sha256 "cdfaf7c64d35c91cdaf63d92e9ab01926d85bd5a208359f0f781aa0c8b86b216"
+      url "https://github.com/Wangnov/gpt-image-2-skill/releases/download/v0.8.1/gpt-image-2-skill-aarch64-apple-darwin.tar.xz"
+      sha256 "3e444e2f787f52d791737c8d3376c98d78de102211b9abf7732fb1f90dc532a6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Wangnov/gpt-image-2-skill/releases/download/v0.8.0/gpt-image-2-skill-x86_64-apple-darwin.tar.xz"
-      sha256 "3cc9fd69c7158cb216e49ca41fc21e630e04c7f85ae85d5f9e46a1bd0de11c56"
+      url "https://github.com/Wangnov/gpt-image-2-skill/releases/download/v0.8.1/gpt-image-2-skill-x86_64-apple-darwin.tar.xz"
+      sha256 "2a60158250d3864b4c81aef1feccfdeadef91d215baff8d0fed5a0e57ae5d87b"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Wangnov/gpt-image-2-skill/releases/download/v0.8.0/gpt-image-2-skill-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "b9f140be93c526b081c8cbd5d7694c1da14247925979011df33920c6264f7221"
+      url "https://github.com/Wangnov/gpt-image-2-skill/releases/download/v0.8.1/gpt-image-2-skill-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "11c9c04c80adbec9e3674154e01e806649f8b66a1cbf723b549be225f3308f38"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Wangnov/gpt-image-2-skill/releases/download/v0.8.0/gpt-image-2-skill-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "8e72ae202b1d22b78804be26172fb9b012858c511ed9278f16783a14ee482e8a"
+      url "https://github.com/Wangnov/gpt-image-2-skill/releases/download/v0.8.1/gpt-image-2-skill-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "d0b25be518fb934012e6b2e5ae123e8b180163891dbbc57ae1d0532215402221"
     end
   end
   license "MIT"
