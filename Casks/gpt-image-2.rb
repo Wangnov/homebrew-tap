@@ -1,9 +1,9 @@
 cask "gpt-image-2" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.8.0"
-  sha256 arm:   "e364de6cc01943f64ed0639cbcbd486c501118ce9612d67f650801008706d58e",
-         intel: "5d3b6b1ad26584d64c695e3f68400c3bfd3198903d64a4de3350d1d2d5427f50"
+  version "0.8.1"
+  sha256 arm:   "dd259e4d871c27a99b576d031358cefa7b5dd6daabf0d8041690755224f6a2d0",
+         intel: "664323868d83197247eb38d3a48dbaf8b0740062395d5805b2a091e2f99f1286"
 
   url "https://github.com/Wangnov/gpt-image-2-skill/releases/download/v#{version}/GPT.Image.2_#{version}_#{arch}.dmg"
   name "GPT Image 2"
