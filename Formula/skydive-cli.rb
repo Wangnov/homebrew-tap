@@ -1,8 +1,8 @@
 class SkydiveCli < Formula
   desc "Control OpenAI Skydive on macOS and capture task results for AI agents"
   homepage "https://skydivecli.com/en/"
-  url "https://github.com/Wangnov/skydive-cli/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "5c0f7e9a7e4c594250f911024871194724464f370e2fe8d8e42024d4d69abb4a"
+  url "https://github.com/Wangnov/skydive-cli/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "4b621f6b41f4c546d1f63fa83b78a95927df5c2ccd4e0d205561e0eb67e5d629"
   license "MIT"
 
   depends_on :macos
